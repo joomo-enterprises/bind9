@@ -131,9 +131,11 @@ releases.
 - Ingest: `build-ingest.py` emits the mongosh payload; two figures per article
   (labeled hero at top, unlabeled companion before the closing Next).
 - GitHub: **github.com/joomo-enterprises/bind9** — `main`, release
-  **v1.0.0** with the docs + PATCH bundle.
-- Download item: `bind9-cve-2026-19630-19667-documentation-set`,
-  series `bind9-part-`, topic slug `core-infrastructure`.
+  **v1.0.0** with the docs + PATCH bundle
+  `bind9-cve-2026-19630-19667-docs-and-patch.zip`.
+- Download item: `6b11dbceb454e02b4df62f6a` — kind download,
+  slug `bind9-cve-2026-19630-19667-documentation-set`,
+  series `bind9-part-`, topic slug `core-infrastructure`, v1.0.0, 80 KB.
 - Live: 10 articles under
   `https://owlman.info/article/core-infrastructure/bind9-part-0N-*`;
   every URL returns 200 with two `article-fig` blocks, and every image
